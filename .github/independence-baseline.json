@@ -1,0 +1,12 @@
+[
+ {
+  "rule": "escape",
+  "file": "tools/reflow-hard-wraps.falsify.mjs",
+  "text": "const Z = resolve(HERE, '../../Zenodotus');"
+ },
+ {
+  "rule": "sibling",
+  "file": "tools/reflow-hard-wraps.falsify.mjs",
+  "text": "const Z = resolve(HERE, '../../Zenodotus');"
+ }
+]
